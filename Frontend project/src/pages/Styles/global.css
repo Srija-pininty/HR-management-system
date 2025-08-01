@@ -1,0 +1,125 @@
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f4f6f8;
+  margin: 0;
+  color: #333;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 40px auto;
+  padding: 20px;
+  background: #fff;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+  border-radius: 10px;
+}
+
+/* Headings */
+h1, h2, h3 {
+  color: #2c3e50;
+  font-weight: 600;
+}
+
+/* Button Styles */
+button {
+  background-color: #0066cc;
+  color: white;
+  border: none;
+  padding: 10px 18px;
+  border-radius: 6px;
+  font-size: 14px;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+button:hover {
+  background-color: #004c99;
+}
+
+/* Table Styles */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+}
+
+table th,
+table td {
+  padding: 12px 15px;
+  border-bottom: 1px solid #e0e0e0;
+  text-align: left;
+}
+
+table th {
+  background-color: #f2f4f7;
+  color: #444;
+  font-weight: 500;
+}
+
+table tr:nth-child(even) {
+  background-color: #fafafa;
+}
+
+/* Form Elements */
+input[type="text"],
+input[type="email"],
+input[type="password"],
+select,
+textarea {
+  width: 100%;
+  padding: 10px;
+  margin-top: 6px;
+  margin-bottom: 12px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  background-color: #fefefe;
+  transition: border-color 0.2s;
+}
+
+input:focus,
+textarea:focus,
+select:focus {
+  outline: none;
+  border-color: #0066cc;
+  box-shadow: 0 0 3px rgba(0, 102, 204, 0.3);
+}
+
+/* Flex layout for actions */
+.actions {
+  display: flex;
+  gap: 10px;
+}
+
+/* Alerts */
+.alert {
+  padding: 10px 15px;
+  border-radius: 5px;
+  margin-top: 10px;
+}
+
+.alert.error {
+  background-color: #ffe5e5;
+  color: #c00;
+}
+
+.alert.success {
+  background-color: #e5ffe5;
+  color: #0a0;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .container {
+    padding: 15px;
+    margin: 20px;
+  }
+
+  table th, table td {
+    font-size: 13px;
+  }
+
+  button {
+    padding: 8px 14px;
+    font-size: 13px;
+  }
+}
